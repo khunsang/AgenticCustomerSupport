@@ -1,0 +1,2213 @@
+[
+  {
+    "@timestamp": "2026-12-10 16:16:48.320",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "bedrock_agentcore.app"
+      },
+      "timeUnixNano": 1796919408320690000,
+      "observedTimeUnixNano": 1796919408320993300,
+      "severityNumber": 9,
+      "severityText": "INFO",
+      "body": "Returning streaming response (generator) (0.000s)",
+      "attributes": {
+        "otelSpanID": "88ab24dfb5dac906",
+        "otelTraceID": "6b1ad07055144ce1489c15233b48eacd",
+        "otelTraceSampled": true,
+        "otelServiceName": "CustomerSupport_default_CustomerSupport.DEFAULT",
+        "code.file.path": "/var/task/bedrock_agentcore/runtime/app.py",
+        "code.function.name": "_handle_invocation",
+        "code.line.number": 873
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "88ab24dfb5dac906"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQNxgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.321",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "bedrock_agentcore.app"
+      },
+      "timeUnixNano": 1796919408321770000,
+      "observedTimeUnixNano": 1796919408321914600,
+      "severityNumber": 9,
+      "severityText": "INFO",
+      "body": "Invoking Agent.....",
+      "attributes": {
+        "otelSpanID": "88ab24dfb5dac906",
+        "otelTraceID": "6b1ad07055144ce1489c15233b48eacd",
+        "otelTraceSampled": true,
+        "otelServiceName": "CustomerSupport_default_CustomerSupport.DEFAULT",
+        "code.file.path": "/var/task/main.py",
+        "code.function.name": "invoke",
+        "code.line.number": 150
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "88ab24dfb5dac906"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQOBgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.399",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "bedrock_agentcore.memory.client"
+      },
+      "timeUnixNano": 1796919408399557400,
+      "observedTimeUnixNano": 1796919408399675000,
+      "severityNumber": 9,
+      "severityText": "INFO",
+      "body": "Created event: 0000001796919408322#0abe2002",
+      "attributes": {
+        "otelSpanID": "47dcb495034507dc",
+        "otelTraceID": "6b1ad07055144ce1489c15233b48eacd",
+        "otelTraceSampled": true,
+        "otelServiceName": "CustomerSupport_default_CustomerSupport.DEFAULT",
+        "code.file.path": "/var/task/bedrock_agentcore/memory/client.py",
+        "code.function.name": "create_event",
+        "code.line.number": 555
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "47dcb495034507dc"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQORgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.399",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "cloud.region": "us-west-2",
+          "aws.log.stream.names": "otel-rt-logs",
+          "telemetry.sdk.name": "opentelemetry",
+          "aws.service.type": "gen_ai_agent",
+          "telemetry.sdk.language": "python",
+          "cloud.provider": "aws",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "telemetry.sdk.version": "1.44.0",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "telemetry.auto.version": "0.21.0-aws"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-agentcore",
+        "version": "0.65b0"
+      },
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "0117b7d08ad815d0",
+      "parentSpanId": "47dcb495034507dc",
+      "flags": 256,
+      "name": "Bedrock AgentCore.CreateEvent",
+      "kind": "CLIENT",
+      "startTimeUnixNano": 1796919408322798800,
+      "endTimeUnixNano": 1796919408399489000,
+      "durationNano": 76690237,
+      "attributes": {
+        "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+        "telemetry.extended": "true",
+        "rpc.service": "Bedrock AgentCore",
+        "aws.remote.resource.identifier": "CustomerSupport_default_SharedMemory-AKuljuB1pt",
+        "rpc.system": "aws-api",
+        "aws.remote.service": "AWS::BedrockAgentCore",
+        "aws.local.environment": "bedrock-agentcore:default",
+        "aws.remote.operation": "CreateEvent",
+        "server.address": "bedrock-agentcore.us-west-2.amazonaws.com",
+        "aws.request_id": "aed9bf22-47ea-4319-8a51-601788bfb3fb",
+        "http.status_code": 201,
+        "aws.local.operation": "UnmappedOperation",
+        "aws.span.kind": "CLIENT",
+        "aws.region": "us-west-2",
+        "gen_ai.memory.id": "CustomerSupport_default_SharedMemory-AKuljuB1pt",
+        "aws.remote.resource.type": "AWS::BedrockAgentCore::Memory",
+        "aws.auth.region": "us-west-2",
+        "rpc.method": "CreateEvent",
+        "server.port": 443,
+        "retry_attempts": 0,
+        "PlatformType": "AWS::BedrockAgentCore",
+        "http.response.status_code": 201,
+        "aws.auth.account.access_key": "ASIA5VUEDXLNIXEMMSGM",
+        "session.id": "753f8ed6-98c9-48e7-b9d2-fdf062661432"
+      },
+      "status": {
+        "code": "UNSET"
+      }
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgauP5vlAAAAAqEAfOgABrGtBOAAAAJSIAEoroL4haY0MMDv+IWmNDgzQL2vCUjDkgNQ77sCIAIQMBgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.573",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "cloud.region": "us-west-2",
+          "aws.log.stream.names": "otel-rt-logs",
+          "telemetry.sdk.name": "opentelemetry",
+          "aws.service.type": "gen_ai_agent",
+          "telemetry.sdk.language": "python",
+          "cloud.provider": "aws",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "telemetry.sdk.version": "1.44.0",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "telemetry.auto.version": "0.21.0-aws"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-agentcore",
+        "version": "0.65b0"
+      },
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "61bfdddcfe7837c0",
+      "parentSpanId": "47dcb495034507dc",
+      "flags": 256,
+      "name": "Bedrock AgentCore.RetrieveMemoryRecords",
+      "kind": "CLIENT",
+      "startTimeUnixNano": 1796919408400235500,
+      "endTimeUnixNano": 1796919408573249000,
+      "durationNano": 173013510,
+      "attributes": {
+        "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+        "telemetry.extended": "true",
+        "rpc.service": "Bedrock AgentCore",
+        "aws.remote.resource.identifier": "CustomerSupport_default_SharedMemory-AKuljuB1pt",
+        "rpc.system": "aws-api",
+        "aws.remote.service": "AWS::BedrockAgentCore",
+        "aws.local.environment": "bedrock-agentcore:default",
+        "aws.remote.operation": "RetrieveMemoryRecords",
+        "server.address": "bedrock-agentcore.us-west-2.amazonaws.com",
+        "aws.request_id": "3102396f-fbb5-4deb-b1d0-36464f018e90",
+        "http.status_code": 200,
+        "aws.local.operation": "UnmappedOperation",
+        "aws.span.kind": "CLIENT",
+        "aws.region": "us-west-2",
+        "gen_ai.memory.id": "CustomerSupport_default_SharedMemory-AKuljuB1pt",
+        "aws.remote.resource.type": "AWS::BedrockAgentCore::Memory",
+        "aws.auth.region": "us-west-2",
+        "rpc.method": "RetrieveMemoryRecords",
+        "server.port": 443,
+        "retry_attempts": 0,
+        "PlatformType": "AWS::BedrockAgentCore",
+        "http.response.status_code": 200,
+        "aws.auth.account.access_key": "ASIA5VUEDXLNIXEMMSGM",
+        "session.id": "753f8ed6-98c9-48e7-b9d2-fdf062661432"
+      },
+      "status": {
+        "code": "UNSET"
+      }
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgauP5vlAAAAAqEAfOgABrGtBOAAAAJSIAEoroL4haY0MMDv+IWmNDgzQL2vCUjDkgNQ77sCIAIQMRgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.573",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "bedrock_agentcore.memory.client"
+      },
+      "timeUnixNano": 1796919408573317600,
+      "observedTimeUnixNano": 1796919408573434000,
+      "severityNumber": 9,
+      "severityText": "INFO",
+      "body": "Retrieved 1 memories from namespace: /users/1gbhu1uftukivki49nvicmeqbp/facts",
+      "attributes": {
+        "otelSpanID": "47dcb495034507dc",
+        "otelTraceID": "6b1ad07055144ce1489c15233b48eacd",
+        "otelTraceSampled": true,
+        "otelServiceName": "CustomerSupport_default_CustomerSupport.DEFAULT",
+        "code.file.path": "/var/task/bedrock_agentcore/memory/client.py",
+        "code.function.name": "retrieve_memories",
+        "code.line.number": 414
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "47dcb495034507dc"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQOhgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.576",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "bedrock_agentcore.memory.integrations.strands.session_manager"
+      },
+      "timeUnixNano": 1796919408576991500,
+      "observedTimeUnixNano": 1796919408577067000,
+      "severityNumber": 9,
+      "severityText": "INFO",
+      "body": "Retrieved 1 customer context items",
+      "attributes": {
+        "otelSpanID": "47dcb495034507dc",
+        "otelTraceID": "6b1ad07055144ce1489c15233b48eacd",
+        "otelTraceSampled": true,
+        "otelServiceName": "CustomerSupport_default_CustomerSupport.DEFAULT",
+        "code.file.path": "/var/task/bedrock_agentcore/memory/integrations/strands/session_manager.py",
+        "code.function.name": "retrieve_customer_context",
+        "code.line.number": 940
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "47dcb495034507dc"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQPBgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.576",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "bedrock_agentcore.memory.client"
+      },
+      "timeUnixNano": 1796919408576631000,
+      "observedTimeUnixNano": 1796919408576717600,
+      "severityNumber": 9,
+      "severityText": "INFO",
+      "body": "Retrieved 0 memories from namespace: /summaries/1gbhu1uftukivki49nvicmeqbp/753f8ed6-98c9-48e7-b9d2-fdf062661432",
+      "attributes": {
+        "otelSpanID": "47dcb495034507dc",
+        "otelTraceID": "6b1ad07055144ce1489c15233b48eacd",
+        "otelTraceSampled": true,
+        "otelServiceName": "CustomerSupport_default_CustomerSupport.DEFAULT",
+        "code.file.path": "/var/task/bedrock_agentcore/memory/client.py",
+        "code.function.name": "retrieve_memories",
+        "code.line.number": 414
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "47dcb495034507dc"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQOxgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.576",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "cloud.region": "us-west-2",
+          "aws.log.stream.names": "otel-rt-logs",
+          "telemetry.sdk.name": "opentelemetry",
+          "aws.service.type": "gen_ai_agent",
+          "telemetry.sdk.language": "python",
+          "cloud.provider": "aws",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "telemetry.sdk.version": "1.44.0",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "telemetry.auto.version": "0.21.0-aws"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-agentcore",
+        "version": "0.65b0"
+      },
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "b471e0cdc6957da1",
+      "parentSpanId": "47dcb495034507dc",
+      "flags": 256,
+      "name": "Bedrock AgentCore.RetrieveMemoryRecords",
+      "kind": "CLIENT",
+      "startTimeUnixNano": 1796919408401629200,
+      "endTimeUnixNano": 1796919408576583000,
+      "durationNano": 174953593,
+      "attributes": {
+        "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+        "telemetry.extended": "true",
+        "rpc.service": "Bedrock AgentCore",
+        "aws.remote.resource.identifier": "CustomerSupport_default_SharedMemory-AKuljuB1pt",
+        "rpc.system": "aws-api",
+        "aws.remote.service": "AWS::BedrockAgentCore",
+        "aws.local.environment": "bedrock-agentcore:default",
+        "aws.remote.operation": "RetrieveMemoryRecords",
+        "server.address": "bedrock-agentcore.us-west-2.amazonaws.com",
+        "aws.request_id": "fdcf9703-f44d-4603-a3e4-5dd6665d6486",
+        "http.status_code": 200,
+        "aws.local.operation": "UnmappedOperation",
+        "aws.span.kind": "CLIENT",
+        "aws.region": "us-west-2",
+        "gen_ai.memory.id": "CustomerSupport_default_SharedMemory-AKuljuB1pt",
+        "aws.remote.resource.type": "AWS::BedrockAgentCore::Memory",
+        "aws.auth.region": "us-west-2",
+        "rpc.method": "RetrieveMemoryRecords",
+        "server.port": 443,
+        "retry_attempts": 0,
+        "PlatformType": "AWS::BedrockAgentCore",
+        "http.response.status_code": 200,
+        "aws.auth.account.access_key": "ASIA5VUEDXLNIXEMMSGM",
+        "session.id": "753f8ed6-98c9-48e7-b9d2-fdf062661432"
+      },
+      "status": {
+        "code": "UNSET"
+      }
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgauP5vlAAAAAqEAfOgABrGtBOAAAAJSIAEoroL4haY0MMDv+IWmNDgzQL2vCUjDkgNQ77sCIAIQMhgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579817000,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "content": [
+          {
+            "text": "Here are the details for the USB-C Hub:\n\n- **Product ID:** PROD-004\n- **Price:** $54.99\n- **Description:** A 7-in-1 USB-C hub with HDMI, USB-A, an SD card reader, and ethernet.\n\nI can also check the warranty on it if you'd like. Is there anything else I can help with?"
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.assistant.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQSRgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579877600,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "content": [
+          {
+            "toolResult": {
+              "content": [
+                {
+                  "text": "{\"statusCode\":200,\"body\":\"{\\\"product\\\": \\\"Smart Watch\\\", \\\"warranty_months\\\": 24, \\\"status\\\": \\\"active\\\", \\\"expires\\\": \\\"2028-01-15\\\"}\"}"
+                }
+              ],
+              "toolUseId": "tooluse_qmVyAhMP410N2bmm4FiN8j",
+              "status": "success"
+            }
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.user.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQTRgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579772200,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "content": [
+          {
+            "toolUse": {
+              "input": {
+                "query": "USB-C Hub"
+              },
+              "name": "get_product_info",
+              "toolUseId": "tooluse_rNfrPgG7Ac4UrlFqOnSSTx"
+            }
+          }
+        ],
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "tooluse_rNfrPgG7Ac4UrlFqOnSSTx",
+            "function": {
+              "name": "get_product_info",
+              "arguments": {
+                "query": "USB-C Hub"
+              }
+            }
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.assistant.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQRhgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579787500,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "id": "tooluse_rNfrPgG7Ac4UrlFqOnSSTx",
+        "content": [
+          {
+            "text": "Found products:\nPROD-004: USB-C Hub - $54.99 - 7-in-1 USB-C hub with HDMI, USB-A, SD card reader, and ethernet"
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.tool.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQRxgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579801600,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "content": [
+          {
+            "toolResult": {
+              "content": [
+                {
+                  "text": "Found products:\nPROD-004: USB-C Hub - $54.99 - 7-in-1 USB-C hub with HDMI, USB-A, SD card reader, and ethernet"
+                }
+              ],
+              "toolUseId": "tooluse_rNfrPgG7Ac4UrlFqOnSSTx",
+              "status": "success"
+            }
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.user.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQSBgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579633200,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "content": [
+          {
+            "text": "<user_context>The user checked the warranty for product PROD-001, which is Wireless Headphones with a 12-month warranty that is active and expires on 2027-03-01.</user_context>"
+          },
+          {
+            "text": "Hi, my name is Sarah and I recently bought a USB-C Hub"
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.user.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQPhgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579832300,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "content": [
+          {
+            "text": "<user_context>The user checked the warranty for product PROD-001, which is Wireless Headphones with a 12-month warranty that is active and expires on 2027-03-01.</user_context>"
+          },
+          {
+            "text": "Check the warranty for PROD-002"
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.user.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQShgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579849000,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "content": [
+          {
+            "toolUse": {
+              "input": {
+                "product_id": "PROD-002"
+              },
+              "name": "WarrantyCheck___check_warranty",
+              "toolUseId": "tooluse_qmVyAhMP410N2bmm4FiN8j"
+            }
+          }
+        ],
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "tooluse_qmVyAhMP410N2bmm4FiN8j",
+            "function": {
+              "name": "WarrantyCheck___check_warranty",
+              "arguments": {
+                "product_id": "PROD-002"
+              }
+            }
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.assistant.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQSxgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579892700,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "content": [
+          {
+            "text": "Here's the warranty information for PROD-002:\n\n- **Product:** Smart Watch\n- **Warranty length:** 24 months\n- **Status:** Active\n- **Expires:** January 15, 2028\n\nPROD-002 is the Smart Watch. Your USB-C Hub is PROD-004, so this result isn't for the hub. I can check the hub's warranty too if you'd like.\n\nIs there anything else I can help you with?"
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.assistant.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQThgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579755500,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "content": [
+          {
+            "text": "<user_context>The user checked the warranty for product PROD-001, which is Wireless Headphones with a 12-month warranty that is active and expires on 2027-03-01.</user_context>"
+          },
+          {
+            "text": "Tell me about the USB-C Hub"
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.user.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQRRgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579710000,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "id": "tooluse_pLIEI9x9So1cQUrtUdLGeK",
+        "content": [
+          {
+            "text": "Return policy for accessories: Window: 14 days, Condition: Must be in original packaging, unused, Refund: Store credit or exchange"
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.tool.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQQhgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579863800,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "id": "tooluse_qmVyAhMP410N2bmm4FiN8j",
+        "content": [
+          {
+            "text": "{\"statusCode\":200,\"body\":\"{\\\"product\\\": \\\"Smart Watch\\\", \\\"warranty_months\\\": 24, \\\"status\\\": \\\"active\\\", \\\"expires\\\": \\\"2028-01-15\\\"}\"}"
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.tool.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQTBgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579656400,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "content": [
+          {
+            "reasoningContent": {
+              "reasoningText": {
+                "text": "",
+                "signature": "CAQS/AUKEggUEAEYAjgBQgh0aGlua2luZxIMA7/9HO9c09w7/az9GgwfvFQ2qcZuIVhAk7wiMDWrbm/yU0bM1OGkEwbA5AKgR5pJhVnqkSoAq2FJOtRLcHUv+wgoU0G8jQ4Y4okZ1iqXBYaqa54kXQqaMZ5GsUvwtlsphEKRIV/We7VnEEP6ZJfaDT3nnTegHomY1Y31ZCXXCtvST1xutGGSWIdKcjfkc/XAZ3uUFtTZ369X0f6bYKh/p4VnOSju3V64E1sxnT+l5uJfWdpKAHEbZ3fQgldsKbHgS/a5vTscnnjRAr0hHKEVLbDKb+oCuMfrjnea1pkmxiM80Q3s+1We6VPZpA5oNpzH02wsl6k/LtuRzM8MzW6CJerIibY2Fm9NAp1JlrcvXt/SZd6xzbRYp41pHGo/BkQSBFGYULjhp99og3r4n9nMF2yCR8LCm5UyR7S30kpob2zBOBgDI6j2NCjpst38bDqSbyjBByS4Rt2Mv3GM2+6oWJocdaBKXvSFTnzsQpQTrlZmbLvMoKpNTBKec66iS6Ly0/Ws2inZLkuWpt15wSUDrEBf6i/IF63uAzoFFc6zdpIFH0hWeARY4nlEueQKwpJmUzwvQusuj/1L/B0ry/iCQvlBYGL57n5o06b+R32sOiPNlqFPoigzaRkZama9nsNSXUQlsBNrppOY0Si0W9JxzqWzf1zg3X85R2GTMllDu/NSKUX+5/0Za0K+yLfWZe9PyZc29D/NVSHrmiTLQByVL/F0R3ce+27wyhVUA5RpWN/q5cuI4y2JF/tCcPpy7wwaj4eFqMUKhTwEgW+nAx+L8La4rdofH6pL6NzJPhTZ6L1O86giqLnukfnlMCY+bYHstTUbOhRl48Tg29PdBojRQOkjDEkljecTIegG8wyKE+C9qtwCNga2V61MtSj3aCvSGe9+NtZmDt2fp/A3p7iBoumzeYksXoKZ0UYdbfO9bR/Q8+CWcF2l0IhPQu8/VWIel2psyappFxZSg1pdsTIPAg+8vCbmhBgB"
+              }
+            }
+          },
+          {
+            "text": "Hi Sarah, thanks for reaching out! I see you recently bought a USB-C Hub. What can I help you with? For example, I can:\n\n- Look up the product details\n- Explain the return policy\n- Check the warranty status (if you have the product ID)\n\nTell me what you need, and I'll look into it."
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.assistant.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQPxgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579740200,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "content": [
+          {
+            "text": "Here's the return policy for accessories:\n\n- **Return window:** 14 days\n- **Condition:** The item must be unused and in its original packaging.\n- **Refund type:** Store credit or an exchange. It isn't refunded to your original payment method.\n\nIf you want to return your USB-C Hub, start the return within 14 days of getting it. Keep the packaging and don't use the hub before you send it back.\n\nDo you have any other questions, or would you like help with something else?"
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.assistant.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQRBgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579588600,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "content": [
+          {
+            "text": "You are a helpful and professional customer support assistant for an e-commerce company.\nYour role is to:\n- Provide accurate information using the tools available to you\n- Be friendly, patient, and understanding with customers\n- Always offer additional help after answering questions\n- If you can't help with something, direct customers to the appropriate contact\n\nYou have access to tools for looking up return policies, searching product information, and more.\nAdditional tools may be available at runtime — always check your full tool list and use the most appropriate tool for each customer request.\nAlways use tools to get accurate, up-to-date information rather than guessing.\nFacts in <user_context> are recalled from memory and may be WRONG: they are inferred from\nearlier conversations, and a question the customer merely asked (\"is PROD-003 under\nwarranty?\") can be recorded as ownership. Therefore:\n- Do NOT name or refer to a specific product or order that the customer has not mentioned\n  in THIS conversation. Answer only what was asked.\n- Never state or imply that the customer owns, bought, or is returning a specific product\n  unless they said so in this conversation or a tool output confirms it.\n- If a recalled fact seems relevant, ASK rather than assert.\nUse <user_context> to choose which tool to call and to address the customer by name — never\nas a product fact you repeat back to them."
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.system.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQPRgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579724800,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "content": [
+          {
+            "toolResult": {
+              "content": [
+                {
+                  "text": "Return policy for accessories: Window: 14 days, Condition: Must be in original packaging, unused, Refund: Store credit or exchange"
+                }
+              ],
+              "toolUseId": "tooluse_pLIEI9x9So1cQUrtUdLGeK",
+              "status": "success"
+            }
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.user.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQQxgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579693300,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "content": [
+          {
+            "toolUse": {
+              "input": {
+                "product_category": "accessories"
+              },
+              "name": "get_return_policy",
+              "toolUseId": "tooluse_pLIEI9x9So1cQUrtUdLGeK"
+            }
+          }
+        ],
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "tooluse_pLIEI9x9So1cQUrtUdLGeK",
+            "function": {
+              "name": "get_return_policy",
+              "arguments": {
+                "product_category": "accessories"
+              }
+            }
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.assistant.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQQRgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579674600,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "content": [
+          {
+            "text": "<user_context>The user checked the warranty for product PROD-001, which is Wireless Headphones with a 12-month warranty that is active and expires on 2027-03-01.</user_context>"
+          },
+          {
+            "text": "What's the return policy for accessories?"
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.user.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQQBgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:48.579",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919408579907800,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "content": [
+          {
+            "text": "<user_context>The user checked the warranty for product PROD-001, which is Wireless Headphones with a 12-month warranty that is active and expires on 2027-03-01.</user_context>"
+          },
+          {
+            "text": "Do you remember my name?"
+          }
+        ]
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.user.message"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQTxgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:49.580",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "cloud.region": "us-west-2",
+          "aws.log.stream.names": "otel-rt-logs",
+          "telemetry.sdk.name": "opentelemetry",
+          "aws.service.type": "gen_ai_agent",
+          "telemetry.sdk.language": "python",
+          "cloud.provider": "aws",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "telemetry.sdk.version": "1.44.0",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "telemetry.auto.version": "0.21.0-aws"
+        }
+      },
+      "scope": {
+        "name": "strands.telemetry.tracer",
+        "version": ""
+      },
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "395b56114c4ed356",
+      "parentSpanId": "472d5c85dd96b60f",
+      "flags": 256,
+      "name": "chat",
+      "kind": "INTERNAL",
+      "startTimeUnixNano": 1796919408578186200,
+      "endTimeUnixNano": 1796919409580769000,
+      "durationNano": 1002582688,
+      "attributes": {
+        "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+        "gen_ai.usage.prompt_tokens": 3085,
+        "gen_ai.usage.output_tokens": 27,
+        "gen_ai.server.request.duration": 994,
+        "gen_ai.usage.total_tokens": 3112,
+        "gen_ai.usage.completion_tokens": 27,
+        "aws.genai.span_kind": "LLM",
+        "gen_ai.event.start_time": "2026-12-10T16:16:48.578206+00:00",
+        "gen_ai.server.time_to_first_token": 847,
+        "aws.local.environment": "bedrock-agentcore:default",
+        "gen_ai.provider.name": "strands-agents",
+        "gen_ai.operation.name": "chat",
+        "gen_ai.event.end_time": "2026-12-10T16:16:49.580738+00:00",
+        "gen_ai.usage.input_tokens": 3085,
+        "aws.genai.token_count_total": 3112,
+        "gen_ai.request.model": "global.anthropic.claude-sonnet-5-5",
+        "PlatformType": "AWS::BedrockAgentCore",
+        "session.id": "753f8ed6-98c9-48e7-b9d2-fdf062661432",
+        "gen_ai.system": "strands-agents"
+      },
+      "events": [
+        {
+          "timeUnixNano": 1796919408578250000,
+          "name": "gen_ai.system.message",
+          "attributes": {
+            "content": "[{\"text\": \"You are a helpful and professional customer support assistant for an e-commerce company.\\nYour role is to:\\n- Provide accurate information using the tools available to you\\n- Be friendly, patient, and understanding with customers\\n- Always offer additional help after answering questions\\n- If you can't help with something, direct customers to the appropriate contact\\n\\nYou have access to tools for looking up return policies, searching product information, and more.\\nAdditional tools may be available at runtime — always check your full tool list and use the most appropriate tool for each customer request.\\nAlways use tools to get accurate, up-to-date information rather than guessing.\\nFacts in <user_context> are recalled from memory and may be WRONG: they are inferred from\\nearlier conversations, and a question the customer merely asked (\\\"is PROD-003 under\\nwarranty?\\\") can be recorded as ownership. Therefore:\\n- Do NOT name or refer to a specific product or order that the customer has not mentioned\\n  in THIS conversation. Answer only what was asked.\\n- Never state or imply that the customer owns, bought, or is returning a specific product\\n  unless they said so in this conversation or a tool output confirms it.\\n- If a recalled fact seems relevant, ASK rather than assert.\\nUse <user_context> to choose which tool to call and to address the customer by name — never\\nas a product fact you repeat back to them.\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408578266000,
+          "name": "gen_ai.user.message",
+          "attributes": {
+            "content": "[{\"text\": \"<user_context>The user checked the warranty for product PROD-001, which is Wireless Headphones with a 12-month warranty that is active and expires on 2027-03-01.</user_context>\"}, {\"text\": \"Hi, my name is Sarah and I recently bought a USB-C Hub\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408578293200,
+          "name": "gen_ai.assistant.message",
+          "attributes": {
+            "content": "[{\"reasoningContent\": {\"reasoningText\": {\"text\": \"\", \"signature\": \"CAQS/AUKEggUEAEYAjgBQgh0aGlua2luZxIMA7/9HO9c09w7/az9GgwfvFQ2qcZuIVhAk7wiMDWrbm/yU0bM1OGkEwbA5AKgR5pJhVnqkSoAq2FJOtRLcHUv+wgoU0G8jQ4Y4okZ1iqXBYaqa54kXQqaMZ5GsUvwtlsphEKRIV/We7VnEEP6ZJfaDT3nnTegHomY1Y31ZCXXCtvST1xutGGSWIdKcjfkc/XAZ3uUFtTZ369X0f6bYKh/p4VnOSju3V64E1sxnT+l5uJfWdpKAHEbZ3fQgldsKbHgS/a5vTscnnjRAr0hHKEVLbDKb+oCuMfrjnea1pkmxiM80Q3s+1We6VPZpA5oNpzH02wsl6k/LtuRzM8MzW6CJerIibY2Fm9NAp1JlrcvXt/SZd6xzbRYp41pHGo/BkQSBFGYULjhp99og3r4n9nMF2yCR8LCm5UyR7S30kpob2zBOBgDI6j2NCjpst38bDqSbyjBByS4Rt2Mv3GM2+6oWJocdaBKXvSFTnzsQpQTrlZmbLvMoKpNTBKec66iS6Ly0/Ws2inZLkuWpt15wSUDrEBf6i/IF63uAzoFFc6zdpIFH0hWeARY4nlEueQKwpJmUzwvQusuj/1L/B0ry/iCQvlBYGL57n5o06b+R32sOiPNlqFPoigzaRkZama9nsNSXUQlsBNrppOY0Si0W9JxzqWzf1zg3X85R2GTMllDu/NSKUX+5/0Za0K+yLfWZe9PyZc29D/NVSHrmiTLQByVL/F0R3ce+27wyhVUA5RpWN/q5cuI4y2JF/tCcPpy7wwaj4eFqMUKhTwEgW+nAx+L8La4rdofH6pL6NzJPhTZ6L1O86giqLnukfnlMCY+bYHstTUbOhRl48Tg29PdBojRQOkjDEkljecTIegG8wyKE+C9qtwCNga2V61MtSj3aCvSGe9+NtZmDt2fp/A3p7iBoumzeYksXoKZ0UYdbfO9bR/Q8+CWcF2l0IhPQu8/VWIel2psyappFxZSg1pdsTIPAg+8vCbmhBgB\"}, \"providerData\": {\"provider\": \"anthropic\", \"modelId\": \"global.anthropic.claude-sonnet-5-5\", \"data\": {}}}}, {\"text\": \"Hi Sarah, thanks for reaching out! I see you recently bought a USB-C Hub. What can I help you with? For example, I can:\\n\\n- Look up the product details\\n- Explain the return policy\\n- Check the warranty status (if you have the product ID)\\n\\nTell me what you need, and I'll look into it.\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408578304800,
+          "name": "gen_ai.user.message",
+          "attributes": {
+            "content": "[{\"text\": \"<user_context>The user checked the warranty for product PROD-001, which is Wireless Headphones with a 12-month warranty that is active and expires on 2027-03-01.</user_context>\"}, {\"text\": \"What's the return policy for accessories?\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408578317600,
+          "name": "gen_ai.assistant.message",
+          "attributes": {
+            "content": "[{\"toolUse\": {\"toolUseId\": \"tooluse_pLIEI9x9So1cQUrtUdLGeK\", \"name\": \"get_return_policy\", \"input\": {\"product_category\": \"accessories\"}}}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408578331400,
+          "name": "gen_ai.tool.message",
+          "attributes": {
+            "content": "[{\"toolResult\": {\"toolUseId\": \"tooluse_pLIEI9x9So1cQUrtUdLGeK\", \"status\": \"success\", \"content\": [{\"text\": \"Return policy for accessories: Window: 14 days, Condition: Must be in original packaging, unused, Refund: Store credit or exchange\"}]}}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408578344000,
+          "name": "gen_ai.assistant.message",
+          "attributes": {
+            "content": "[{\"text\": \"Here's the return policy for accessories:\\n\\n- **Return window:** 14 days\\n- **Condition:** The item must be unused and in its original packaging.\\n- **Refund type:** Store credit or an exchange. It isn't refunded to your original payment method.\\n\\nIf you want to return your USB-C Hub, start the return within 14 days of getting it. Keep the packaging and don't use the hub before you send it back.\\n\\nDo you have any other questions, or would you like help with something else?\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408578355700,
+          "name": "gen_ai.user.message",
+          "attributes": {
+            "content": "[{\"text\": \"<user_context>The user checked the warranty for product PROD-001, which is Wireless Headphones with a 12-month warranty that is active and expires on 2027-03-01.</user_context>\"}, {\"text\": \"Tell me about the USB-C Hub\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408578368300,
+          "name": "gen_ai.assistant.message",
+          "attributes": {
+            "content": "[{\"toolUse\": {\"toolUseId\": \"tooluse_rNfrPgG7Ac4UrlFqOnSSTx\", \"name\": \"get_product_info\", \"input\": {\"query\": \"USB-C Hub\"}}}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408578381800,
+          "name": "gen_ai.tool.message",
+          "attributes": {
+            "content": "[{\"toolResult\": {\"toolUseId\": \"tooluse_rNfrPgG7Ac4UrlFqOnSSTx\", \"status\": \"success\", \"content\": [{\"text\": \"Found products:\\nPROD-004: USB-C Hub - $54.99 - 7-in-1 USB-C hub with HDMI, USB-A, SD card reader, and ethernet\"}]}}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408578392300,
+          "name": "gen_ai.assistant.message",
+          "attributes": {
+            "content": "[{\"text\": \"Here are the details for the USB-C Hub:\\n\\n- **Product ID:** PROD-004\\n- **Price:** $54.99\\n- **Description:** A 7-in-1 USB-C hub with HDMI, USB-A, an SD card reader, and ethernet.\\n\\nI can also check the warranty on it if you'd like. Is there anything else I can help with?\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408578403800,
+          "name": "gen_ai.user.message",
+          "attributes": {
+            "content": "[{\"text\": \"<user_context>The user checked the warranty for product PROD-001, which is Wireless Headphones with a 12-month warranty that is active and expires on 2027-03-01.</user_context>\"}, {\"text\": \"Check the warranty for PROD-002\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408578416400,
+          "name": "gen_ai.assistant.message",
+          "attributes": {
+            "content": "[{\"toolUse\": {\"toolUseId\": \"tooluse_qmVyAhMP410N2bmm4FiN8j\", \"name\": \"WarrantyCheck___check_warranty\", \"input\": {\"product_id\": \"PROD-002\"}}}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408578435600,
+          "name": "gen_ai.tool.message",
+          "attributes": {
+            "content": "[{\"toolResult\": {\"status\": \"success\", \"toolUseId\": \"tooluse_qmVyAhMP410N2bmm4FiN8j\", \"content\": [{\"text\": \"{\\\"statusCode\\\":200,\\\"body\\\":\\\"{\\\\\\\"product\\\\\\\": \\\\\\\"Smart Watch\\\\\\\", \\\\\\\"warranty_months\\\\\\\": 24, \\\\\\\"status\\\\\\\": \\\\\\\"active\\\\\\\", \\\\\\\"expires\\\\\\\": \\\\\\\"2028-01-15\\\\\\\"}\\\"}\"}], \"isError\": false}}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408578446800,
+          "name": "gen_ai.assistant.message",
+          "attributes": {
+            "content": "[{\"text\": \"Here's the warranty information for PROD-002:\\n\\n- **Product:** Smart Watch\\n- **Warranty length:** 24 months\\n- **Status:** Active\\n- **Expires:** January 15, 2028\\n\\nPROD-002 is the Smart Watch. Your USB-C Hub is PROD-004, so this result isn't for the hub. I can check the hub's warranty too if you'd like.\\n\\nIs there anything else I can help you with?\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408578458000,
+          "name": "gen_ai.user.message",
+          "attributes": {
+            "content": "[{\"text\": \"<user_context>The user checked the warranty for product PROD-001, which is Wireless Headphones with a 12-month warranty that is active and expires on 2027-03-01.</user_context>\"}, {\"text\": \"Do you remember my name?\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919409580731000,
+          "name": "gen_ai.choice",
+          "attributes": {
+            "message": "[{\"text\": \"Yes, your name is Sarah. Is there anything else I can help you with today?\"}]",
+            "finish_reason": "end_turn"
+          }
+        }
+      ],
+      "status": {
+        "code": "OK"
+      }
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQUhgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:49.580",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "schemaUrl": "https://opentelemetry.io/schemas/1.30.0"
+      },
+      "timeUnixNano": 0,
+      "observedTimeUnixNano": 1796919409580056800,
+      "severityNumber": 0,
+      "severityText": "",
+      "body": {
+        "finish_reason": "end_turn",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": [
+            {
+              "text": "Yes, your name is Sarah. Is there anything else I can help you with today?"
+            }
+          ]
+        }
+      },
+      "attributes": {
+        "gen_ai.system": "aws.bedrock"
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "eventName": "gen_ai.choice"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgauKuG0AAAAAM/pCR8ABrGs/8AAAAZCIAEohebzhaY0MKz3+IWmNDgeQNX9A0iO+QFQqbcBIAIQHRgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:49.580",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "cloud.region": "us-west-2",
+          "aws.log.stream.names": "otel-rt-logs",
+          "telemetry.sdk.name": "opentelemetry",
+          "aws.service.type": "gen_ai_agent",
+          "telemetry.sdk.language": "python",
+          "cloud.provider": "aws",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "telemetry.sdk.version": "1.44.0",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "telemetry.auto.version": "0.21.0-aws"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-runtime",
+        "version": "0.65b0"
+      },
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "605a96ce8b7bf7b0",
+      "parentSpanId": "395b56114c4ed356",
+      "flags": 256,
+      "name": "chat global.anthropic.claude-sonnet-5-5",
+      "kind": "CLIENT",
+      "startTimeUnixNano": 1796919408579553800,
+      "endTimeUnixNano": 1796919409580294000,
+      "durationNano": 1000740331,
+      "attributes": {
+        "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+        "aws.cost.currency": "USD",
+        "rpc.service": "Bedrock Runtime",
+        "aws.remote.resource.identifier": "global.anthropic.claude-sonnet-5-5",
+        "aws.cost.total": 0.00644,
+        "aws.local.environment": "bedrock-agentcore:default",
+        "aws.remote.operation": "ConverseStream",
+        "gen_ai.provider.name": "aws.bedrock",
+        "server.address": "bedrock-runtime.us-west-2.amazonaws.com",
+        "gen_ai.request.max_tokens": 128000,
+        "aws.request_id": "8d84bb4a-e762-4847-91ee-eb9698f4d110",
+        "aws.local.operation": "UnmappedOperation",
+        "aws.span.kind": "CLIENT",
+        "aws.auth.region": "us-west-2",
+        "rpc.method": "ConverseStream",
+        "gen_ai.response.finish_reasons": [
+          "end_turn"
+        ],
+        "server.port": 443,
+        "gen_ai.request.model": "global.anthropic.claude-sonnet-5-5",
+        "http.response.status_code": 200,
+        "gen_ai.system": "aws.bedrock",
+        "telemetry.extended": "true",
+        "gen_ai.usage.output_tokens": 27,
+        "aws.genai.span_kind": "LLM",
+        "aws.cost.inference.token.output": 0.00027,
+        "rpc.system": "aws-api",
+        "aws.remote.service": "AWS::BedrockRuntime",
+        "aws.cost.inference.token.input": 0.00617,
+        "http.status_code": 200,
+        "aws.region": "us-west-2",
+        "aws.remote.resource.type": "AWS::Bedrock::Model",
+        "gen_ai.operation.name": "chat",
+        "gen_ai.usage.input_tokens": 3085,
+        "aws.genai.token_count_total": 3112,
+        "retry_attempts": 0,
+        "PlatformType": "AWS::BedrockAgentCore",
+        "aws.auth.account.access_key": "ASIA5VUEDXLNIXEMMSGM",
+        "session.id": "753f8ed6-98c9-48e7-b9d2-fdf062661432"
+      },
+      "status": {
+        "code": "UNSET"
+      }
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQURgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:49.655",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "cloud.region": "us-west-2",
+          "aws.log.stream.names": "otel-rt-logs",
+          "telemetry.sdk.name": "opentelemetry",
+          "aws.service.type": "gen_ai_agent",
+          "telemetry.sdk.language": "python",
+          "cloud.provider": "aws",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "telemetry.sdk.version": "1.44.0",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "telemetry.auto.version": "0.21.0-aws"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.botocore.bedrock-agentcore",
+        "version": "0.65b0"
+      },
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "732760c804c62641",
+      "parentSpanId": "472d5c85dd96b60f",
+      "flags": 256,
+      "name": "Bedrock AgentCore.CreateEvent",
+      "kind": "CLIENT",
+      "startTimeUnixNano": 1796919409581136400,
+      "endTimeUnixNano": 1796919409655267000,
+      "durationNano": 74130795,
+      "attributes": {
+        "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+        "telemetry.extended": "true",
+        "rpc.service": "Bedrock AgentCore",
+        "aws.remote.resource.identifier": "CustomerSupport_default_SharedMemory-AKuljuB1pt",
+        "rpc.system": "aws-api",
+        "aws.remote.service": "AWS::BedrockAgentCore",
+        "aws.local.environment": "bedrock-agentcore:default",
+        "aws.remote.operation": "CreateEvent",
+        "server.address": "bedrock-agentcore.us-west-2.amazonaws.com",
+        "aws.request_id": "fc648c35-1a60-4adb-9f53-5f7520031e79",
+        "http.status_code": 201,
+        "aws.local.operation": "UnmappedOperation",
+        "aws.span.kind": "CLIENT",
+        "aws.region": "us-west-2",
+        "gen_ai.memory.id": "CustomerSupport_default_SharedMemory-AKuljuB1pt",
+        "aws.remote.resource.type": "AWS::BedrockAgentCore::Memory",
+        "aws.auth.region": "us-west-2",
+        "rpc.method": "CreateEvent",
+        "server.port": 443,
+        "retry_attempts": 0,
+        "PlatformType": "AWS::BedrockAgentCore",
+        "http.response.status_code": 201,
+        "aws.auth.account.access_key": "ASIA5VUEDXLNIXEMMSGM",
+        "session.id": "753f8ed6-98c9-48e7-b9d2-fdf062661432"
+      },
+      "status": {
+        "code": "UNSET"
+      }
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQUxgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:49.655",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.44.0",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "aws.log.stream.names": "otel-rt-logs",
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "cloud.provider": "aws",
+          "cloud.region": "us-west-2",
+          "telemetry.auto.version": "0.21.0-aws",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "aws.service.type": "gen_ai_agent"
+        }
+      },
+      "scope": {
+        "name": "bedrock_agentcore.memory.client"
+      },
+      "timeUnixNano": 1796919409655338800,
+      "observedTimeUnixNano": 1796919409655454700,
+      "severityNumber": 9,
+      "severityText": "INFO",
+      "body": "Created event: 0000001796919409580#e91bf259",
+      "attributes": {
+        "otelSpanID": "472d5c85dd96b60f",
+        "otelTraceID": "6b1ad07055144ce1489c15233b48eacd",
+        "otelTraceSampled": true,
+        "otelServiceName": "CustomerSupport_default_CustomerSupport.DEFAULT",
+        "code.file.path": "/var/task/bedrock_agentcore/memory/client.py",
+        "code.function.name": "create_event",
+        "code.line.number": 555
+      },
+      "flags": 1,
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "472d5c85dd96b60f"
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQUBgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:49.656",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "cloud.region": "us-west-2",
+          "aws.log.stream.names": "otel-rt-logs",
+          "telemetry.sdk.name": "opentelemetry",
+          "aws.service.type": "gen_ai_agent",
+          "telemetry.sdk.language": "python",
+          "cloud.provider": "aws",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "telemetry.sdk.version": "1.44.0",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "telemetry.auto.version": "0.21.0-aws"
+        }
+      },
+      "scope": {
+        "name": "opentelemetry.instrumentation.starlette",
+        "version": "0.65b0"
+      },
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "88ab24dfb5dac906",
+      "parentSpanId": "e502be738bec9e8f",
+      "flags": 768,
+      "name": "POST /invocations",
+      "kind": "SERVER",
+      "startTimeUnixNano": 1796919408320289500,
+      "endTimeUnixNano": 1796919409656917800,
+      "durationNano": 1336628258,
+      "attributes": {
+        "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+        "net.peer.port": 57804,
+        "telemetry.extended": "true",
+        "http.target": "/invocations",
+        "http.flavor": "1.1",
+        "http.url": "http://86d1305e-f364-092c-2d00-166fd4ef2ba5.lambda-microvm.us-west-2.on.aws/invocations",
+        "net.peer.ip": "127.0.0.1",
+        "http.host": "127.0.0.1:8080",
+        "aws.local.environment": "bedrock-agentcore:default",
+        "http.status_code": 200,
+        "aws.local.operation": "POST /invocations",
+        "aws.span.kind": "SERVER",
+        "http.server_name": "86d1305e-f364-092c-2d00-166fd4ef2ba5.lambda-microvm.us-west-2.on.aws",
+        "net.host.port": 8080,
+        "http.route": "/invocations",
+        "PlatformType": "AWS::BedrockAgentCore",
+        "http.method": "POST",
+        "http.response.status_code": 200,
+        "session.id": "753f8ed6-98c9-48e7-b9d2-fdf062661432",
+        "http.scheme": "http"
+      },
+      "status": {
+        "code": "UNSET"
+      }
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQVhgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:49.656",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "cloud.region": "us-west-2",
+          "aws.log.stream.names": "otel-rt-logs",
+          "telemetry.sdk.name": "opentelemetry",
+          "aws.service.type": "gen_ai_agent",
+          "telemetry.sdk.language": "python",
+          "cloud.provider": "aws",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "telemetry.sdk.version": "1.44.0",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "telemetry.auto.version": "0.21.0-aws"
+        }
+      },
+      "scope": {
+        "name": "strands.telemetry.tracer",
+        "version": ""
+      },
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "47dcb495034507dc",
+      "parentSpanId": "88ab24dfb5dac906",
+      "flags": 256,
+      "name": "invoke_agent Strands Agents",
+      "kind": "INTERNAL",
+      "startTimeUnixNano": 1796919408322366700,
+      "endTimeUnixNano": 1796919409656520400,
+      "durationNano": 1334153694,
+      "attributes": {
+        "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+        "gen_ai.usage.prompt_tokens": 19751,
+        "gen_ai.usage.output_tokens": 815,
+        "gen_ai.usage.cache_write_input_tokens": 0,
+        "gen_ai.agent.name": "Strands Agents",
+        "gen_ai.usage.total_tokens": 20566,
+        "gen_ai.usage.completion_tokens": 815,
+        "aws.genai.span_kind": "AGENT",
+        "gen_ai.event.start_time": "2026-12-10T16:16:48.322391+00:00",
+        "aws.local.environment": "bedrock-agentcore:default",
+        "gen_ai.provider.name": "strands-agents",
+        "gen_ai.operation.name": "invoke_agent",
+        "gen_ai.event.end_time": "2026-12-10T16:16:49.656501+00:00",
+        "gen_ai.usage.input_tokens": 19751,
+        "aws.genai.token_count_total": 20566,
+        "gen_ai.request.model": "global.anthropic.claude-sonnet-5-5",
+        "gen_ai.usage.cache_read_input_tokens": 0,
+        "gen_ai.agent.tools": "[\"get_return_policy\", \"get_product_info\", \"WarrantyCheck___check_warranty\", \"WebSearch___WebSearch\"]",
+        "PlatformType": "AWS::BedrockAgentCore",
+        "gen_ai.usage.cache_creation.input_tokens": 0,
+        "session.id": "753f8ed6-98c9-48e7-b9d2-fdf062661432",
+        "gen_ai.system": "strands-agents",
+        "gen_ai.usage.cache_read.input_tokens": 0
+      },
+      "events": [
+        {
+          "timeUnixNano": 1796919408322450200,
+          "name": "gen_ai.system.message",
+          "attributes": {
+            "content": "[{\"text\": \"You are a helpful and professional customer support assistant for an e-commerce company.\\nYour role is to:\\n- Provide accurate information using the tools available to you\\n- Be friendly, patient, and understanding with customers\\n- Always offer additional help after answering questions\\n- If you can't help with something, direct customers to the appropriate contact\\n\\nYou have access to tools for looking up return policies, searching product information, and more.\\nAdditional tools may be available at runtime — always check your full tool list and use the most appropriate tool for each customer request.\\nAlways use tools to get accurate, up-to-date information rather than guessing.\\nFacts in <user_context> are recalled from memory and may be WRONG: they are inferred from\\nearlier conversations, and a question the customer merely asked (\\\"is PROD-003 under\\nwarranty?\\\") can be recorded as ownership. Therefore:\\n- Do NOT name or refer to a specific product or order that the customer has not mentioned\\n  in THIS conversation. Answer only what was asked.\\n- Never state or imply that the customer owns, bought, or is returning a specific product\\n  unless they said so in this conversation or a tool output confirms it.\\n- If a recalled fact seems relevant, ASK rather than assert.\\nUse <user_context> to choose which tool to call and to address the customer by name — never\\nas a product fact you repeat back to them.\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408322467800,
+          "name": "gen_ai.user.message",
+          "attributes": {
+            "content": "[{\"text\": \"Do you remember my name?\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919409656479500,
+          "name": "gen_ai.choice",
+          "attributes": {
+            "message": "Yes, your name is Sarah. Is there anything else I can help you with today?\n",
+            "finish_reason": "end_turn"
+          }
+        }
+      ],
+      "status": {
+        "code": "OK"
+      }
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQVRgB"
+  },
+  {
+    "@timestamp": "2026-12-10 16:16:49.656",
+    "@message": {
+      "resource": {
+        "attributes": {
+          "deployment.environment.name": "bedrock-agentcore:default",
+          "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "service.name": "CustomerSupport_default_CustomerSupport.DEFAULT",
+          "cloud.region": "us-west-2",
+          "aws.log.stream.names": "otel-rt-logs",
+          "telemetry.sdk.name": "opentelemetry",
+          "aws.service.type": "gen_ai_agent",
+          "telemetry.sdk.language": "python",
+          "cloud.provider": "aws",
+          "service.instance.id": "732b8ce7-6846-4371-a26f-2359ee7c0f8e",
+          "cloud.resource_id": "arn:aws:bedrock-agentcore:us-west-2:939801164506:runtime/CustomerSupport_default_CustomerSupport-244o7o2w9e/runtime-endpoint/DEFAULT:DEFAULT",
+          "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/CustomerSupport_default_CustomerSupport-244o7o2w9e-DEFAULT",
+          "telemetry.sdk.version": "1.44.0",
+          "cloud.platform": "aws_bedrock_agentcore",
+          "telemetry.auto.version": "0.21.0-aws"
+        }
+      },
+      "scope": {
+        "name": "strands.telemetry.tracer",
+        "version": ""
+      },
+      "traceId": "6b1ad07055144ce1489c15233b48eacd",
+      "spanId": "472d5c85dd96b60f",
+      "parentSpanId": "47dcb495034507dc",
+      "flags": 256,
+      "name": "execute_event_loop_cycle",
+      "kind": "INTERNAL",
+      "startTimeUnixNano": 1796919408577418200,
+      "endTimeUnixNano": 1796919409656074200,
+      "durationNano": 1078655873,
+      "attributes": {
+        "aws.local.service": "CustomerSupport_default_CustomerSupport.DEFAULT",
+        "gen_ai.operation.name": "execute_event_loop_cycle",
+        "gen_ai.event.end_time": "2026-12-10T16:16:49.656057+00:00",
+        "event_loop.cycle_id": "a9b24a10-dea7-4101-83f2-a6b0c21ad17b",
+        "gen_ai.event.start_time": "2026-12-10T16:16:48.577447+00:00",
+        "PlatformType": "AWS::BedrockAgentCore",
+        "session.id": "753f8ed6-98c9-48e7-b9d2-fdf062661432",
+        "gen_ai.system": "strands-agents",
+        "aws.local.environment": "bedrock-agentcore:default",
+        "gen_ai.provider.name": "strands-agents"
+      },
+      "events": [
+        {
+          "timeUnixNano": 1796919408577505300,
+          "name": "gen_ai.user.message",
+          "attributes": {
+            "content": "[{\"text\": \"<user_context>The user checked the warranty for product PROD-001, which is Wireless Headphones with a 12-month warranty that is active and expires on 2027-03-01.</user_context>\"}, {\"text\": \"Hi, my name is Sarah and I recently bought a USB-C Hub\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408577544000,
+          "name": "gen_ai.assistant.message",
+          "attributes": {
+            "content": "[{\"reasoningContent\": {\"reasoningText\": {\"text\": \"\", \"signature\": \"CAQS/AUKEggUEAEYAjgBQgh0aGlua2luZxIMA7/9HO9c09w7/az9GgwfvFQ2qcZuIVhAk7wiMDWrbm/yU0bM1OGkEwbA5AKgR5pJhVnqkSoAq2FJOtRLcHUv+wgoU0G8jQ4Y4okZ1iqXBYaqa54kXQqaMZ5GsUvwtlsphEKRIV/We7VnEEP6ZJfaDT3nnTegHomY1Y31ZCXXCtvST1xutGGSWIdKcjfkc/XAZ3uUFtTZ369X0f6bYKh/p4VnOSju3V64E1sxnT+l5uJfWdpKAHEbZ3fQgldsKbHgS/a5vTscnnjRAr0hHKEVLbDKb+oCuMfrjnea1pkmxiM80Q3s+1We6VPZpA5oNpzH02wsl6k/LtuRzM8MzW6CJerIibY2Fm9NAp1JlrcvXt/SZd6xzbRYp41pHGo/BkQSBFGYULjhp99og3r4n9nMF2yCR8LCm5UyR7S30kpob2zBOBgDI6j2NCjpst38bDqSbyjBByS4Rt2Mv3GM2+6oWJocdaBKXvSFTnzsQpQTrlZmbLvMoKpNTBKec66iS6Ly0/Ws2inZLkuWpt15wSUDrEBf6i/IF63uAzoFFc6zdpIFH0hWeARY4nlEueQKwpJmUzwvQusuj/1L/B0ry/iCQvlBYGL57n5o06b+R32sOiPNlqFPoigzaRkZama9nsNSXUQlsBNrppOY0Si0W9JxzqWzf1zg3X85R2GTMllDu/NSKUX+5/0Za0K+yLfWZe9PyZc29D/NVSHrmiTLQByVL/F0R3ce+27wyhVUA5RpWN/q5cuI4y2JF/tCcPpy7wwaj4eFqMUKhTwEgW+nAx+L8La4rdofH6pL6NzJPhTZ6L1O86giqLnukfnlMCY+bYHstTUbOhRl48Tg29PdBojRQOkjDEkljecTIegG8wyKE+C9qtwCNga2V61MtSj3aCvSGe9+NtZmDt2fp/A3p7iBoumzeYksXoKZ0UYdbfO9bR/Q8+CWcF2l0IhPQu8/VWIel2psyappFxZSg1pdsTIPAg+8vCbmhBgB\"}, \"providerData\": {\"provider\": \"anthropic\", \"modelId\": \"global.anthropic.claude-sonnet-5-5\", \"data\": {}}}}, {\"text\": \"Hi Sarah, thanks for reaching out! I see you recently bought a USB-C Hub. What can I help you with? For example, I can:\\n\\n- Look up the product details\\n- Explain the return policy\\n- Check the warranty status (if you have the product ID)\\n\\nTell me what you need, and I'll look into it.\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408577559300,
+          "name": "gen_ai.user.message",
+          "attributes": {
+            "content": "[{\"text\": \"<user_context>The user checked the warranty for product PROD-001, which is Wireless Headphones with a 12-month warranty that is active and expires on 2027-03-01.</user_context>\"}, {\"text\": \"What's the return policy for accessories?\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408577575200,
+          "name": "gen_ai.assistant.message",
+          "attributes": {
+            "content": "[{\"toolUse\": {\"toolUseId\": \"tooluse_pLIEI9x9So1cQUrtUdLGeK\", \"name\": \"get_return_policy\", \"input\": {\"product_category\": \"accessories\"}}}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408577591300,
+          "name": "gen_ai.tool.message",
+          "attributes": {
+            "content": "[{\"toolResult\": {\"toolUseId\": \"tooluse_pLIEI9x9So1cQUrtUdLGeK\", \"status\": \"success\", \"content\": [{\"text\": \"Return policy for accessories: Window: 14 days, Condition: Must be in original packaging, unused, Refund: Store credit or exchange\"}]}}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408577604900,
+          "name": "gen_ai.assistant.message",
+          "attributes": {
+            "content": "[{\"text\": \"Here's the return policy for accessories:\\n\\n- **Return window:** 14 days\\n- **Condition:** The item must be unused and in its original packaging.\\n- **Refund type:** Store credit or an exchange. It isn't refunded to your original payment method.\\n\\nIf you want to return your USB-C Hub, start the return within 14 days of getting it. Keep the packaging and don't use the hub before you send it back.\\n\\nDo you have any other questions, or would you like help with something else?\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408577617400,
+          "name": "gen_ai.user.message",
+          "attributes": {
+            "content": "[{\"text\": \"<user_context>The user checked the warranty for product PROD-001, which is Wireless Headphones with a 12-month warranty that is active and expires on 2027-03-01.</user_context>\"}, {\"text\": \"Tell me about the USB-C Hub\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408577631700,
+          "name": "gen_ai.assistant.message",
+          "attributes": {
+            "content": "[{\"toolUse\": {\"toolUseId\": \"tooluse_rNfrPgG7Ac4UrlFqOnSSTx\", \"name\": \"get_product_info\", \"input\": {\"query\": \"USB-C Hub\"}}}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408577647000,
+          "name": "gen_ai.tool.message",
+          "attributes": {
+            "content": "[{\"toolResult\": {\"toolUseId\": \"tooluse_rNfrPgG7Ac4UrlFqOnSSTx\", \"status\": \"success\", \"content\": [{\"text\": \"Found products:\\nPROD-004: USB-C Hub - $54.99 - 7-in-1 USB-C hub with HDMI, USB-A, SD card reader, and ethernet\"}]}}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408577658400,
+          "name": "gen_ai.assistant.message",
+          "attributes": {
+            "content": "[{\"text\": \"Here are the details for the USB-C Hub:\\n\\n- **Product ID:** PROD-004\\n- **Price:** $54.99\\n- **Description:** A 7-in-1 USB-C hub with HDMI, USB-A, an SD card reader, and ethernet.\\n\\nI can also check the warranty on it if you'd like. Is there anything else I can help with?\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408577671000,
+          "name": "gen_ai.user.message",
+          "attributes": {
+            "content": "[{\"text\": \"<user_context>The user checked the warranty for product PROD-001, which is Wireless Headphones with a 12-month warranty that is active and expires on 2027-03-01.</user_context>\"}, {\"text\": \"Check the warranty for PROD-002\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408577694500,
+          "name": "gen_ai.assistant.message",
+          "attributes": {
+            "content": "[{\"toolUse\": {\"toolUseId\": \"tooluse_qmVyAhMP410N2bmm4FiN8j\", \"name\": \"WarrantyCheck___check_warranty\", \"input\": {\"product_id\": \"PROD-002\"}}}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408577716200,
+          "name": "gen_ai.tool.message",
+          "attributes": {
+            "content": "[{\"toolResult\": {\"status\": \"success\", \"toolUseId\": \"tooluse_qmVyAhMP410N2bmm4FiN8j\", \"content\": [{\"text\": \"{\\\"statusCode\\\":200,\\\"body\\\":\\\"{\\\\\\\"product\\\\\\\": \\\\\\\"Smart Watch\\\\\\\", \\\\\\\"warranty_months\\\\\\\": 24, \\\\\\\"status\\\\\\\": \\\\\\\"active\\\\\\\", \\\\\\\"expires\\\\\\\": \\\\\\\"2028-01-15\\\\\\\"}\\\"}\"}], \"isError\": false}}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408577729300,
+          "name": "gen_ai.assistant.message",
+          "attributes": {
+            "content": "[{\"text\": \"Here's the warranty information for PROD-002:\\n\\n- **Product:** Smart Watch\\n- **Warranty length:** 24 months\\n- **Status:** Active\\n- **Expires:** January 15, 2028\\n\\nPROD-002 is the Smart Watch. Your USB-C Hub is PROD-004, so this result isn't for the hub. I can check the hub's warranty too if you'd like.\\n\\nIs there anything else I can help you with?\"}]"
+          }
+        },
+        {
+          "timeUnixNano": 1796919408577741300,
+          "name": "gen_ai.user.message",
+          "attributes": {
+            "content": "[{\"text\": \"<user_context>The user checked the warranty for product PROD-001, which is Wireless Headphones with a 12-month warranty that is active and expires on 2027-03-01.</user_context>\"}, {\"text\": \"Do you remember my name?\"}]"
+          }
+        }
+      ],
+      "status": {
+        "code": "OK"
+      }
+    },
+    "@ptr": "CukBCqoBCmc5Mzk4MDExNjQ1MDY6L2F3cy9iZWRyb2NrLWFnZW50Y29yZS9ydW50aW1lcy9DdXN0b21lclN1cHBvcnRfZGVmYXVsdF9DdXN0b21lclN1cHBvcnQtMjQ0bzdvMnc5ZS1ERUZBVUxUEAAaJDE1Njg5MGQwLTY3ZWQtNDZjOC1iMzRjLWI0OWQzMGJiNjZmYiIOCLC9wfGlNBCXoY6GpjRA1/T8taU0SAASOBoYAgavrG82AAAABRj6WKYABrGtBlAAAARiIAEosPL3haY0MPj3+IWmNDhXQLO1BkjLrQJQ2vcBIAIQVBgB"
+  }
+]

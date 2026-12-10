@@ -1,10 +1,16 @@
 {
   "targets": {
     "default": {
+      "stackArn": "arn:aws:cloudformation:us-west-2:939801164506:stack/AgentCore-CustomerSupport-default/865c30f0-f32e-11f1-a8b3-0affe25436ad",
       "resources": {
-        "credentials": {}
-      },
-      "stackArn": "arn:aws:cloudformation:us-west-2:939801164506:stack/AgentCore-CustomerSupport-default/865c30f0-f32e-11f1-a8b3-0affe25436ad"
+        "credentials": {
+          "gateway-egress-oauth": {
+            "credentialProviderArn": "arn:aws:bedrock-agentcore:us-west-2:939801164506:token-vault/default/oauth2credentialprovider/CustomerSupport_default_gateway-egress-oauth",
+            "clientSecretArn": "arn:aws:secretsmanager:us-west-2:939801164506:secret:bedrock-agentcore-identity!default/oauth2/CustomerSupport_default_gateway-egress-oauth-168a8ee6-QtpNs4",
+            "authorizerType": "OAuthCredentialProvider"
+          }
+        }
+      }
     }
   }
 }

@@ -1,9 +1,37 @@
 from strands import Agent, tool
 from bedrock_agentcore.runtime import BedrockAgentCoreApp
 from model.load import load_model
+from mcp_client.client import get_gateway_mcp_client, get_secure_gateway_mcp_client
+from memory.session import get_memory_session_manager
+import jwt
 
 app = BedrockAgentCoreApp()
 log = app.logger
+
+# Module-level MCP client: the open AgentCore Gateway (web search). Warranty
+# and refunds live on the JWT-protected secure gateway, added per user below.
+mcp_clients = [get_gateway_mcp_client()]
+
+SYSTEM_PROMPT="""You are a helpful and professional customer support assistant for an e-commerce company.
+Your role is to:
+- Provide accurate information using the tools available to you
+- Be friendly, patient, and understanding with customers
+- Always offer additional help after answering questions
+- If you can't help with something, direct customers to the appropriate contact
+
+You have access to tools for looking up return policies, searching product information, and more.
+Additional tools may be available at runtime — always check your full tool list and use the most appropriate tool for each customer request.
+Always use tools to get accurate, up-to-date information rather than guessing.
+Facts in <user_context> are recalled from memory and may be WRONG: they are inferred from
+earlier conversations, and a question the customer merely asked ("is PROD-003 under
+warranty?") can be recorded as ownership. Therefore:
+- Do NOT name or refer to a specific product or order that the customer has not mentioned
+  in THIS conversation. Answer only what was asked.
+- Never state or imply that the customer owns, bought, or is returning a specific product
+  unless they said so in this conversation or a tool output confirms it.
+- If a recalled fact seems relevant, ASK rather than assert.
+Use <user_context> to choose which tool to call and to address the customer by name — never
+as a product fact you repeat back to them."""
 
 # --- Customer Support Tools ---
 
@@ -48,9 +76,11 @@ def get_product_info(query: str) -> str:
         Product details including name, price, category, and description
     """
     query_lower = query.lower()
+    # Search by ID
     if query.upper() in PRODUCTS:
         p = PRODUCTS[query.upper()]
         return f"{p['name']} ({query.upper()}): ${p['price']}, Category: {p['category']}, {p['description']}, Warranty: {p['warranty_months']} months"
+    # Search by keyword
     results = [f"{pid}: {p['name']} - ${p['price']} - {p['description']}" for pid, p in PRODUCTS.items()
                if query_lower in p['name'].lower() or query_lower in p['description'].lower() or query_lower in p['category'].lower()]
     if results:
@@ -59,39 +89,96 @@ def get_product_info(query: str) -> str:
 
 tools = [get_return_policy, get_product_info]
 
+# Add the Gateway's tools
+for mcp_client in mcp_clients:
+    if mcp_client:
+        tools.append(mcp_client)
+
 # --- Agent Setup ---
 
-_agent = None
+_agents = {}
+# Latest bearer token per (session, user). Updated on every request so the
+# secure gateway client always presents the caller's current, unexpired token.
+_tokens = {}
 
-def get_or_create_agent():
-    global _agent
-    if _agent is None:
-        _agent = Agent(
+def get_or_create_agent(session_id, user_id):
+    # One agent per (session, user): each has its own Memory session manager,
+    # so a request can never be served by another user's agent.
+    key = (session_id, user_id)
+    if key not in _agents:
+        agent_tools = list(tools)
+        # The secure gateway (refunds) authorizes the end user's own token, so
+        # its MCP client is per user and never shared at module scope.
+        secure_client = get_secure_gateway_mcp_client(lambda: _tokens.get(key))
+        if secure_client and _tokens.get(key):
+            agent_tools.append(secure_client)
+        _agents[key] = Agent(
             model=load_model(),
-            system_prompt="""You are a helpful and professional customer support assistant for an e-commerce company.
-Your role is to:
-- Provide accurate information using the tools available to you
-- Be friendly, patient, and understanding with customers
-- Always offer additional help after answering questions
-- If you can't help with something, direct customers to the appropriate contact
-
-You have access to tools for looking up return policies and searching product information.
-Additional tools may be available at runtime — always check your full tool list and use the most appropriate tool for each customer request.
-Always use tools to get accurate, up-to-date information rather than guessing.""",
-            tools=tools
+            session_manager=get_memory_session_manager(session_id, user_id),
+            system_prompt=SYSTEM_PROMPT,
+            tools=agent_tools
         )
-    return _agent
+    return _agents[key]
 
+def extract_bearer_token(context) -> str | None:
+    headers = context.request_headers or {}
+    auth_header = headers.get("Authorization") or headers.get("authorization")
+    if auth_header and auth_header.startswith("Bearer "):
+        return auth_header.split(" ", 1)[1]
+    return None
+
+def extract_user_id(context) -> str | None:
+    """Resolve the Memory actor_id from the verified JWT, falling back to the custom header.
+
+    Claim precedence matters. `sub` is the OIDC subject: stable, unique, and
+    present in every Cognito token. `username` is NOT a safe identity key —
+    when the user pool is configured with UsernameAttributes=email (as this
+    workshop's pool is), Cognito generates an internal UUID and `username`
+    simply mirrors `sub`. In a pool configured differently it could be an
+    email or a display name, so keying Memory on it makes your namespace
+    depend on pool configuration.
+
+    Note also that a Cognito *access* token carries no `email` claim at all,
+    so the email is only available from an ID token or an extra API call.
+    """
+    headers = context.request_headers or {}
+
+    # Try Authorization header first (Bearer JWT)
+    auth_header = headers.get("Authorization") or headers.get("authorization")
+    if auth_header and auth_header.startswith("Bearer "):
+        try:
+            token = auth_header.split(" ", 1)[1]
+            claims = jwt.decode(token, options={"verify_signature": False})
+            # Stable subject first; email only if an ID token was supplied.
+            user_id = claims.get("sub") or claims.get("email")
+            if user_id:
+                return user_id
+        except Exception as e:
+            log.warning(f"Failed to decode JWT for user_id: {e}")
+    else:
+        log.info(f"No Bearer token found. Auth header present: {auth_header is not None}")
+
+    # Fall back to custom header
+    return headers.get("x-amzn-bedrock-agentcore-runtime-custom-user-id")
 
 @app.entrypoint
 async def invoke(payload, context):
     log.info("Invoking Agent.....")
-    agent = get_or_create_agent()
+
+    session_id = context.session_id
+    user_id = extract_user_id(context)
+
+    if not session_id or not user_id:
+        raise ValueError("session_id and user_id are required. Pass --session-id and --user-id when invoking.")
+
+    token = extract_bearer_token(context)
+    if token:
+        _tokens[(session_id, user_id)] = token
+    agent = get_or_create_agent(session_id, user_id)
     stream = agent.stream_async(payload.get("prompt"))
     async for event in stream:
         if "data" in event and isinstance(event["data"], str):
             yield event["data"]
-
 
 if __name__ == "__main__":
     app.run()
